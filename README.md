@@ -1,6 +1,6 @@
-[![Rounds](https://img.shields.io/badge/rounds-3_blind-blue)](https://make.fun/competitions/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
-[![Deadline](https://img.shields.io/badge/deadline-2026--12--15_00%3A10_UTC-orange)](https://make.fun/competitions/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
-[![Paid places](https://img.shields.io/badge/paid_places-Top_6-green)](https://make.fun/competitions/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![make.fun · u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/hioraeriska/since-march-v3/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+[![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/hioraeriska/since-march-v3/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
 
 # Since March
 
